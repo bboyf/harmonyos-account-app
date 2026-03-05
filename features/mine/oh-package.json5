@@ -1,0 +1,15 @@
+{
+  "name": "@ohos_agcit/daily_schedule_mine",
+  "version": "1.0.0",
+  "description": "Please describe the basic information.",
+  "main": "Index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@ohos_agcit/daily_schedule_utils": "file:../../commons/utils",
+    "@ohos_agcit/daily_schedule_component_lib": "file:../../commons/component_lib",
+    "aggregated_login": "file:../../components/aggregated_login",
+    "feed_back": "file:../../components/feed_back",
+    "commonlib": "file:../../commons/commonlib"
+  }
+}

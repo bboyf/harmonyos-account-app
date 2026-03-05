@@ -1,0 +1,11 @@
+{
+  "name": "@ohos_agcit/daily_schedule_component_lib",
+  "version": "1.0.0",
+  "description": "Please describe the basic information.",
+  "main": "Index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "commonlib": "E:\\First-year_graduate_courses\\HarmonyOS\\code\\homework_end\\commons\\commonlib"
+  }
+}
